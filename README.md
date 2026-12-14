@@ -10,34 +10,18 @@ It scans its surroundings by rotating the sensor through a 180-degree range and 
 
 Components used:
 
-ESP32
-
-HC-SR04 Ultrasonic Sensor
-
-Servo Motor
+ESP32, HC-SR04 Ultrasonic Sensor, Servo Motor.
 
 How It Works:
 
 The servo rotates the ultrasonic sensor from 0 to 180 degrees. At each position, the HC-SR04 sends out an ultrasonic pulse and measures how long it takes for the reflected sound wave to return.
 
-The ESP32 uses this time to calculate the distance to nearby objects and sends the measurements through the Serial Monitor.
+The ESP32 uses this time to calculate the distance to nearby objects and sends the measurements through the Serial Monitor. The formula is simple: (wave_speed * total_time)/2. (because it has to reach AND come back)
 
-Stuff I used:
+Languages and extra stuff I used:
 
-C++ (Arduino)
-
-ESP32
-
-PWM
-
-Serial Communication
-
-Wokwi Simulator
-
-What I Learned
-
-Through this project, I gained experience with ultrasonic sensors, servo motor control, PWM, and ESP32 programming. I also learned how to combine different components to build a working system.
+C++ (Arduino), ESP32, PWM, Wokwi Simulator.
 
 Test it yourself: 
 
-[View the project on Wokwi](INSERT YOUR LINK)
+(https://wokwi.com/projects/483372881931485185)
